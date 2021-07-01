@@ -1,0 +1,1 @@
+We learned lots of stuff now, and yesterday what we learned is that we know how to creat a homepage, but way better than the one before. Also what we have learned is that creat a bar up there and like other words on it, also like other work in those words. That's what we've learned today.
